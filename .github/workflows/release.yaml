@@ -101,7 +101,7 @@ jobs:
       contents: read
       pull-requests: read
       actions: read
-    uses: leinardi/gh-reusable-workflows/.github/workflows/dependabot-release.yaml@de01bef0599aae3ab1d10e74c51b0031788b6d11 # v1.7.0
+    uses: leinardi/gh-reusable-workflows/.github/workflows/dependabot-release.yaml@2635363c6cdbba761accc2a3d4a756787d1f911d # v1.8.0
     with:
       ecosystems: gomod
 
@@ -179,7 +179,7 @@ jobs:
       # then describe a binary nobody ships. These two steps are all the action
       # did, minus that. No cache: the release restores nothing CI saved.
       - name: Set up Go
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           check-latest: true
@@ -245,7 +245,7 @@ jobs:
       # No cache, restored or saved: the release builds from a clean module and
       # build cache, and nothing a CI run saved reaches the release binaries.
       - name: Set up Go
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           check-latest: true
@@ -389,7 +389,7 @@ jobs:
           fi
 
       - name: Install cosign
-        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+        uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
 
       - name: Check .goreleaser.yaml
         uses: goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0
@@ -522,7 +522,7 @@ jobs:
 
       - name: Set up the Cloudsmith CLI
         if: ${{ !inputs.dry_run }}
-        uses: cloudsmith-io/cloudsmith-cli-action@92b1383b22bbd36d804b858f273abcdf4d349f6b # v3.2.1
+        uses: cloudsmith-io/cloudsmith-cli-action@1a90fd798ea98f8f44466dd66cb051ee44ef49ad # v3.3.0
         with:
           oidc-namespace: leinardi
           oidc-service-slug: ${{ vars.CLOUDSMITH_SERVICE_SLUG }}
