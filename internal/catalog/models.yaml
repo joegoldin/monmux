@@ -1329,6 +1329,7 @@ models:
       - https://github.com/rockowitz/ddcutil/issues/100#issuecomment-1435477786
   - name: 32GN650-B
     vendor: LG
+    identities: []
     write_enabled: false
     inputs:
       hdmi1:
@@ -1346,7 +1347,6 @@ models:
       - "Direct observation on the tested unit: rear label, DisplayPort EDID, and HDMI 1 picture after `ddcutil --bus 7 setvcp xF4 x0090 --i2c-source-addr=x50 --noverify`"
       - https://github.com/rockowitz/ddcutil/wiki/Switching-input-source-on-LG-monitors
       - https://lists.openwall.net/linux-kernel/2026/08/24/2232
-
   - name: 32GP750-B
     vendor: LG
     identities: []
