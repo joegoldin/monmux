@@ -47,7 +47,8 @@ const (
 	writeOK = 0x2
 )
 
-// busPattern matches the I2C bus a connector's ddc link points at.
+// busPattern matches an I2C bus name: an adapter under a connector, or the
+// target of its ddc link.
 var busPattern = regexp.MustCompile(`^i2c-\d+$`)
 
 // Enumerate lists the connected displays. Displays monmux cannot write to are
